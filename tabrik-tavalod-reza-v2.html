@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تولدت مبارک عمورضا 🎉</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    height: 100%;
+    font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a0b3d 0%, #4a2b7a 25%, #b0559f 55%, #ff9d6c 80%, #ffd93d 100%);
+    background-size: 300% 300%;
+    animation: gradientShift 18s ease infinite;
+    overflow: hidden;
+    position: relative;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .blob {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.45;
+    z-index: 0;
+  }
+  .blob1 { width: 380px; height: 380px; background: #ff6b9d; top: -100px; right: -90px; }
+  .blob2 { width: 320px; height: 320px; background: #6a5cff; bottom: -110px; left: -70px; }
+  .blob3 { width: 260px; height: 260px; background: #ffd93d; bottom: 25%; right: 8%; }
+  .blob4 { width: 200px; height: 200px; background: #ff9d6c; top: 10%; left: 8%; }
+
+  .petals { position: fixed; inset: 0; z-index: 5; pointer-events: none; overflow: hidden; }
+
+  .petal {
+    position: absolute;
+    top: -30px;
+    user-select: none;
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.15));
+    will-change: transform;
+  }
+
+  @keyframes petalFall {
+    0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0; }
+    8% { opacity: 1; }
+    100% { transform: translateY(105vh) translateX(var(--drift)) rotate(var(--spin)); opacity: 0.85; }
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.13);
+    backdrop-filter: blur(28px) saturate(170%);
+    -webkit-backdrop-filter: blur(28px) saturate(170%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 34px;
+    padding: 58px 44px;
+    max-width: 540px;
+    width: 90%;
+    text-align: center;
+    box-shadow:
+      0 30px 80px rgba(0,0,0,0.4),
+      inset 0 1px 1px rgba(255,255,255,0.5),
+      inset 0 0 40px rgba(255,255,255,0.05);
+    position: relative;
+    z-index: 10;
+    animation: popIn 0.9s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: 34px;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.6), rgba(255,255,255,0) 40%, rgba(255,255,255,0) 60%, rgba(255,255,255,0.4));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  @keyframes popIn {
+    0% { transform: scale(0.85) translateY(30px); opacity: 0; }
+    100% { transform: scale(1) translateY(0); opacity: 1; }
+  }
+
+  .cake {
+    font-size: 68px;
+    animation: bounce 2.5s ease-in-out infinite;
+    display: inline-block;
+    filter: drop-shadow(0 12px 16px rgba(0,0,0,0.3));
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-14px) rotate(2deg); }
+  }
+
+  h1 {
+    font-size: 2.5em;
+    color: #ffffff;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.3);
+    margin: 24px 0 8px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.92em;
+    margin-bottom: 28px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  p.msg {
+    font-size: 1.15em;
+    color: rgba(255,255,255,0.94);
+    line-height: 2.15;
+    margin: 0 0 34px;
+    font-weight: 400;
+  }
+
+  .name-highlight {
+    color: #ffd93d;
+    font-weight: 800;
+    text-shadow: 0 0 20px rgba(255,217,61,0.5);
+  }
+
+  .divider {
+    width: 64px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #ffd93d, transparent);
+    margin: 0 auto 28px;
+    border-radius: 10px;
+  }
+
+  #musicBtn {
+    font-family: inherit;
+    font-size: 1em;
+    padding: 15px 38px;
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    color: #2b1055;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  }
+
+  #musicBtn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: #ffffff;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.3);
+  }
+
+  #musicBtn:active {
+    transform: translateY(0) scale(0.98);
+  }
+
+  .footer-note {
+    margin-top: 30px;
+    font-size: 0.82em;
+    color: rgba(255,255,255,0.5);
+  }
+</style>
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+<div class="blob blob4"></div>
+
+<div class="petals" id="petals"></div>
+
+<div class="card">
+  <div class="cake">🎂</div>
+  <h1>تولدت مبارک، <span class="name-highlight">عمورضا</span></h1>
+  <div class="subtitle">با عشق</div>
+  <div class="divider"></div>
+
+  <p class="msg">
+    عمورضا جونم،<br>
+    سال‌هاست که حضورت آرامش خاصی به زندگی‌مون داده.<br>
+    امروز روز توئه؛ روزی که یادآور همه‌ی خوبی‌هاییه که با خودت آوردی.<br>
+    برات آرزو می‌کنم سالی سرشار از آرامش، موفقیت و لحظه‌های ناب داشته باشی.<br>
+    تولدت مبارک. 🥂
+  </p>
+
+  <button id="musicBtn">🔊 پخش آهنگ تولد</button>
+
+  <p class="footer-note">ساخته شده با عشق، برای عمورضا 💌</p>
+</div>
+
+<script>
+  /* ---------- آهنگ اصلی "Happy Birthday to You" با Web Audio API ---------- */
+  let audioCtx = null;
+  let isPlaying = false;
+
+  const N = {
+    F4: 349.23, G4: 392.00, A4: 440.00, Bb4: 466.16, B4: 493.88,
+    C5: 523.25, D5: 587.33, Eb5: 622.25, E5: 659.25, F5: 698.46, G5: 783.99
+  };
+
+  // ملودی استاندارد "Happy Birthday to You" (کلید فا ماژور، دو خط ملودی اصلی)
+  // [نت، مدت به ثانیه]
+  const melody = [
+    // Happy   birth-  day    to     you
+    ['G4', 0.28], ['G4', 0.22], ['A4', 0.5], ['G4', 0.5], ['C5', 0.5], ['B4', 1.0],
+    // Happy   birth-  day    to     you
+    ['G4', 0.28], ['G4', 0.22], ['A4', 0.5], ['G4', 0.5], ['D5', 0.5], ['C5', 1.0],
+    // Happy   birth-  day    dear   Re-    za
+    ['G4', 0.28], ['G4', 0.22], ['G5', 0.5], ['E5', 0.5], ['C5', 0.5], ['B4', 0.5], ['A4', 1.0],
+    // Happy   birth-  day    to     you
+    ['F5', 0.28], ['F5', 0.22], ['E5', 0.5], ['C5', 0.5], ['D5', 0.5], ['C5', 1.1]
+  ];
+
+  function playMelody() {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    let t = audioCtx.currentTime + 0.05;
+
+    melody.forEach(([note, dur]) => {
+      const freq = N[note];
+      const osc = audioCtx.createOscillator();
+      const osc2 = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'sine';
+      osc2.type = 'triangle';
+      osc.frequency.value = freq;
+      osc2.frequency.value = freq;
+
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(0.28, t + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + dur * 0.95);
+
+      osc.connect(gain);
+      osc2.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(t);
+      osc2.start(t);
+      osc.stop(t + dur);
+      osc2.stop(t + dur);
+
+      t += dur;
+    });
+
+    isPlaying = true;
+    setTimeout(() => { isPlaying = false; }, (t - audioCtx.currentTime) * 1000);
+  }
+
+  document.getElementById('musicBtn').addEventListener('click', () => {
+    if (!isPlaying) playMelody();
+  });
+
+  /* ---------- ریزش خودکار و پیوسته‌ی گل ---------- */
+  const flowers = ['🌸', '🌷', '🌹', '🌺', '🌼'];
+  const petalsContainer = document.getElementById('petals');
+
+  function spawnPetal() {
+    const petal = document.createElement('div');
+    petal.className = 'petal';
+    petal.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+
+    const size = Math.random() * 16 + 18;
+    const left = Math.random() * 100;
+    const duration = Math.random() * 4 + 6;
+    const drift = (Math.random() * 160 - 80) + 'px';
+    const spin = (Math.random() * 360 - 180) + 'deg';
+
+    petal.style.left = left + 'vw';
+    petal.style.fontSize = size + 'px';
+    petal.style.setProperty('--drift', drift);
+    petal.style.setProperty('--spin', spin);
+    petal.style.animation = `petalFall ${duration}s linear forwards`;
+
+    petalsContainer.appendChild(petal);
+    setTimeout(() => petal.remove(), duration * 1000);
+  }
+
+  // ریزش پیوسته و خودکار گل، بدون نیاز به هیچ دکمه‌ای
+  setInterval(spawnPetal, 450);
+  for (let i = 0; i < 6; i++) setTimeout(spawnPetal, i * 200);
+</script>
+
+</body>
+</html>
